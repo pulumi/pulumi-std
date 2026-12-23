@@ -57,7 +57,7 @@ def zipmap(keys: Optional[Sequence[_builtins.str]] = None,
 
     return AwaitableZipmapResult(
         result=pulumi.get(__ret__, 'result'))
-def zipmap_output(keys: pulumi.Input[Optional[Sequence[_builtins.str]]] = None,
+def zipmap_output(keys: pulumi.Input[Optional[Sequence[pulumi.Input[_builtins.str]]]] = None,
                   values: pulumi.Input[Optional[Sequence[Any]]] = None,
                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[ZipmapResult]:
     """
