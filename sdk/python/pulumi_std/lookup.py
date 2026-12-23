@@ -59,7 +59,7 @@ def lookup(default: Optional[Any] = None,
 
     return AwaitableLookupResult(
         result=pulumi.get(__ret__, 'result'))
-def lookup_output(default: pulumi.Input[Optional[Optional[Any]]] = None,
+def lookup_output(default: Optional[Any] = None,
                   key: pulumi.Input[Optional[_builtins.str]] = None,
                   map: pulumi.Input[Optional[Mapping[str, Any]]] = None,
                   opts: Optional[Union[pulumi.InvokeOptions, pulumi.InvokeOutputOptions]] = None) -> pulumi.Output[LookupResult]:
